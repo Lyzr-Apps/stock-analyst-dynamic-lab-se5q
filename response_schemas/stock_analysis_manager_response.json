@@ -1,0 +1,28 @@
+{
+  "agent_name": "Stock Analysis Manager",
+  "agent_id": "69957f259838fedc8ed31b96",
+  "description": "Coordinates the morning stock analysis workflow - receives user watchlist, routes to research and writing sub-agents, aggregates the final report.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "report_title": "string",
+    "stocks_analyzed": [
+      "string"
+    ],
+    "executive_summary": "string",
+    "report_date": "string",
+    "delivery_status": "string"
+  },
+  "example_response": {
+    "status": "sample string",
+    "report_title": "sample string",
+    "stocks_analyzed": [
+      "sample string"
+    ],
+    "executive_summary": "sample string",
+    "report_date": "sample string",
+    "delivery_status": "sample string"
+  }
+}

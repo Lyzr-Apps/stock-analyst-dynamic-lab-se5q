@@ -1,0 +1,22 @@
+{
+  "agent_name": "Email Delivery Agent",
+  "agent_id": "69957f3ec764db5254f5ce5e",
+  "description": "Sends the generated stock analysis PDF report as an email attachment to the user's configured email address via Gmail integration.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "recipient_email": "string",
+    "subject": "string",
+    "delivery_time": "string",
+    "message": "string"
+  },
+  "example_response": {
+    "status": "sample string",
+    "recipient_email": "sample string",
+    "subject": "sample string",
+    "delivery_time": "sample string",
+    "message": "sample string"
+  }
+}

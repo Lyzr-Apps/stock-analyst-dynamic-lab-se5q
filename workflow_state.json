@@ -1,0 +1,44 @@
+{
+  "agents": {
+    "stock_analysis_manager": {
+      "agent_id": "69957f259838fedc8ed31b96",
+      "type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "managed_agents": [
+        "69957f125cfd76433be5d49a",
+        "69957f127582602c79da6fff"
+      ]
+    },
+    "news_research_agent": {
+      "agent_id": "69957f125cfd76433be5d49a",
+      "type": "sub-agent",
+      "model": "sonar-pro",
+      "provider": "perplexity"
+    },
+    "report_writer_agent": {
+      "agent_id": "69957f127582602c79da6fff",
+      "type": "sub-agent",
+      "model": "claude-sonnet-4-5",
+      "provider": "anthropic",
+      "file_output": true
+    },
+    "email_delivery_agent": {
+      "agent_id": "69957f3ec764db5254f5ce5e",
+      "type": "independent",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "tools": [
+        "GMAIL_SEND_EMAIL"
+      ]
+    }
+  },
+  "schedule": {
+    "schedule_id": "69957f45399dfadeac379c19",
+    "agent_id": "69957f259838fedc8ed31b96",
+    "cron": "0 7 * * *",
+    "timezone": "America/New_York",
+    "next_run": "2026-02-18T07:00:00-05:00",
+    "is_active": true
+  }
+}

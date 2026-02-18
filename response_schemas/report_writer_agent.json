@@ -1,0 +1,66 @@
+{
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "agent_id": "69957f127582602c79da6fff",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "report_title": {
+        "type": "string"
+      },
+      "executive_summary": {
+        "type": "string"
+      },
+      "market_overview": {
+        "type": "string"
+      },
+      "stock_analyses": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "ticker": {
+              "type": "string"
+            },
+            "company_name": {
+              "type": "string"
+            },
+            "analysis": {
+              "type": "string"
+            },
+            "key_takeaway": {
+              "type": "string"
+            },
+            "risk_level": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "ticker",
+            "company_name",
+            "analysis",
+            "key_takeaway",
+            "risk_level"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "watch_today": {
+        "type": "string"
+      },
+      "report_date": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "report_title",
+      "executive_summary",
+      "market_overview",
+      "stock_analyses",
+      "watch_today",
+      "report_date"
+    ],
+    "additionalProperties": false
+  }
+}

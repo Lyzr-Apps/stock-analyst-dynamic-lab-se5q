@@ -1,0 +1,41 @@
+{
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "agent_id": "69957f259838fedc8ed31b96",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "status": {
+        "type": "string"
+      },
+      "report_title": {
+        "type": "string"
+      },
+      "stocks_analyzed": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "executive_summary": {
+        "type": "string"
+      },
+      "report_date": {
+        "type": "string"
+      },
+      "delivery_status": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "status",
+      "report_title",
+      "stocks_analyzed",
+      "executive_summary",
+      "report_date",
+      "delivery_status"
+    ],
+    "additionalProperties": false
+  }
+}

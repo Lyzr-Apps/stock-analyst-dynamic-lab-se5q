@@ -1,0 +1,65 @@
+{
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "agent_id": "69957f125cfd76433be5d49a",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "stocks": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "ticker": {
+              "type": "string"
+            },
+            "company_name": {
+              "type": "string"
+            },
+            "headlines": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "earnings_update": {
+              "type": "string"
+            },
+            "analyst_actions": {
+              "type": "string"
+            },
+            "key_events": {
+              "type": "string"
+            },
+            "sentiment": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "ticker",
+            "company_name",
+            "headlines",
+            "earnings_update",
+            "analyst_actions",
+            "key_events",
+            "sentiment"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "analysis_date": {
+        "type": "string"
+      },
+      "market_summary": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "stocks",
+      "analysis_date",
+      "market_summary"
+    ],
+    "additionalProperties": false
+  }
+}

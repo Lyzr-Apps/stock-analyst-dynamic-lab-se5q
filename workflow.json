@@ -1,0 +1,72 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Watchlist",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "stock_analysis_manager",
+      "type": "Agent",
+      "label": "Stock Analysis Manager",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "news_research_agent",
+      "type": "Agent",
+      "label": "News Research Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "report_writer_agent",
+      "type": "Agent",
+      "label": "Report Writer Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "email_delivery_agent",
+      "type": "Agent",
+      "label": "Email Delivery Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "scheduler_node",
+      "type": "Conditional",
+      "label": "Scheduled: Daily at 7:00 AM ET",
+      "nodeCategory": "conditional"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Report Delivered",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "stock_analysis_manager"
+    },
+    {
+      "source": "scheduler_node",
+      "target": "stock_analysis_manager"
+    },
+    {
+      "source": "stock_analysis_manager",
+      "target": "news_research_agent"
+    },
+    {
+      "source": "stock_analysis_manager",
+      "target": "report_writer_agent"
+    },
+    {
+      "source": "stock_analysis_manager",
+      "target": "email_delivery_agent"
+    },
+    {
+      "source": "email_delivery_agent",
+      "target": "output_node"
+    }
+  ]
+}

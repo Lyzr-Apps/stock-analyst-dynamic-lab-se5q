@@ -1,0 +1,34 @@
+{
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "agent_id": "69957f3ec764db5254f5ce5e",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "status": {
+        "type": "string"
+      },
+      "recipient_email": {
+        "type": "string"
+      },
+      "subject": {
+        "type": "string"
+      },
+      "delivery_time": {
+        "type": "string"
+      },
+      "message": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "status",
+      "recipient_email",
+      "subject",
+      "delivery_time",
+      "message"
+    ],
+    "additionalProperties": false
+  }
+}
